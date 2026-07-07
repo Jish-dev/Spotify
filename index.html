@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify - Web Player: Music for everyone</title>
+  <link rel="icon" href="Images/Spotify_Primary_Logo_RGB_Green.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+  <div class="main">
+    <nav class="navbar">
+      <div class="logo">
+        <img src="Images/Spotify_Primary_Logo_RGB_White.png" alt="">
+      </div>
+
+      <div class="center-section">
+        <div class="home-btn" title="Home"><i class="fa-solid fa-house"></i></div>
+        <div class="search-container">
+          <span class="b-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+          <input type="text" placeholder="What do you want to play?">
+          <span class="divider">|</span>
+          <span class="b-icon" title="Browse"><i class="fa-solid fa-folder-closed"></i></span>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <a href="#">Premium</a>
+        <a href="#">Support</a>
+        <a href="#">Download</a>
+        <span class="divider">|</span>
+        <a href="#" class="install-btn">
+          <i class="fa-regular fa-circle-down"></i>
+          Install App</a>
+        <a href="#">Sign up</a>
+        <a href="#" class="login-btn">Log in</a>
+      </div>
+    </nav>
+
+    <div class="content">
+      <div class="left-content">
+        <div class="heading">
+          <div class="left-head">
+            <h3>Your Library</h3>
+          </div>
+          <div class="head-btn">
+            <a href="#">
+              <i class="fa-solid fa-plus"></i>
+              Create</a>
+          </div>
+        </div>
+
+        <div class="playlist">
+          <div class="text">
+            <p class="h-play">Create your first playlist</p>
+            <p class="subhead">It's easy, we'll help you</p>
+          </div>
+          <div class="c-btn">
+            <a href="">Create playlist</a>
+          </div>
+        </div>
+
+        <div class="prodcast">
+          <div class="text">
+            <p class="h-play">Let's find some prodcasts to follow</p>
+            <p class="subhead">We'll keep you updated on new episodes</p>
+          </div>
+          <div class="c-btn">
+            <a href="">Browse Prodcasts</a>
+          </div>
+        </div>
+        <div class="links">
+          <a href="#">Legal</a>
+          <a href="#">Safety & Privacy Center</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookies</a>
+          <a href="#">About Ads</a>
+          <a href="#">Accessibility</a>
+        </div>
+        <div class="cookie"><a href="">Cookies</a></div>
+        <div class="lan">
+          <a href="">
+            <i class="fa-solid fa-globe"></i>
+            English</a>
+        </div>
+      </div>
+
+      <div class="right-content">
+        <div class="trend-head">
+          <div class="trend">
+            <h2>Trending songs</h2>
+          </div>
+          <div class="show"><a href="">Show all</a></div>
+        </div>
+        <div class="main-card">
+
+          <div class="card">
+            <img src="Images/bandhu.jpg" alt="" class="card-img">
+            <h3 class="card-title">Bandhu 2.0(From "Cocktail 2")</h3>
+            <p class="card-subtitle">Pritam, Kavita Seth, Neeraj Shridhar,Irshad Kamil</p>
+          </div>
+          <div class="card">
+            <img src="Images/put jamya.jpeg" alt="" class="card-img">
+            <h3 class="card-title">Putt Jam Te Lau</h3>
+            <p class="card-subtitle">Prem Dhillon,The Kidd, Jenny Johal</p>
+          </div>
+          <div class="card">
+            <img src="Images/inaam.jpeg" alt="" class="card-img">
+            <h3 class="card-title">Inaam (Ft. Badshah)</h3>
+            <p class="card-subtitle">Jasleen Royal,Badshah, Ansh Chahal</p>
+          </div>
+          <div class="card">
+            <img src="Images/headline.jpg" alt="" class="card-img">
+            <h3 class="card-title">Headliner</h3>
+            <p class="card-subtitle">Naveen Sandhu, Haakam</p>
+          </div>
+          <div class="card">
+            <img src="Images/dai.jpeg" alt="" class="card-img">
+            <h3 class="card-title">Dai Dai</h3>
+            <p class="card-subtitle">Shakira, Burna Boy</p>
+          </div>
+          <div class="card">
+            <img src="Images/ucha-lamba.jpg" alt="" class="card-img">
+            <h3 class="card-title">Ucha Lamba Kad Forever (From...</h3>
+            <p class="card-subtitle">Anand Raj Anand, Vikram Montrose, Rubai, Meggh...</p>
+          </div>
+          <div class="card">
+            <img src="Images/Sadi-Sun.jpg" alt="" class="card-img">
+            <h3 class="card-title">Sadi Sun</h3>
+            <p class="card-subtitle">Harsh Nussi</p>
+          </div>
+          <div class="card">
+            <img src="Images/aarzu.jpeg" alt="" class="card-img">
+            <h3 class="card-title" style="font-size: 14px;">Aarzu (With Azim Azhar)</h3>
+            <p class="card-subtitle">Azim Azhar, Noor, Khan, Madhuxo</p>
+          </div>
+          <div class="card">
+            <img src="Images/tere-pass.jpg" alt="" class="card-img">
+            <h3 class="card-title" style="font-size: 15px;">Tere Paas Main -
+              Female Version (From...</h3>
+            <p class="card-subtitle">A.R Rahman, Irshad kamil, Deepali Sahay</p>
+          </div>
+        </div>
+
+        <div class="top-head">
+          <div class="top">
+            <h2>Popular artists</h2>
+          </div>
+          <div class="showall">
+            <a href="">Show all</a>
+          </div>
+        </div>
+        <div class="main-img">
+          <div class="card">
+            <div class="image">
+              <img src="Images/pritam.jpeg" alt="">
+              <h3 class="card-title">Pritam</h3>
+              <p class="card-subtitle">Artist</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="image">
+              <img src="Images/arr.jpeg" alt="">
+              <h3 class="card-title">A.R.Rahman</h3>
+              <p class="card-subtitle">Artist</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="image">
+              <img src="Images/arjith.jpeg" alt="">
+              <h3 class="card-title">Arjit Singh</h3>
+              <p class="card-subtitle">Artist</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="image">
+              <img src="Images/sachin.jpeg" alt="">
+              <h3 class="card-title">Sachin-Jigar</h3>
+              <p class="card-subtitle">Artist</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="image">
+              <img src="Images/vishal.jpeg" alt="">
+              <h3 class="card-title">Vishal-Shekhar</h3>
+              <p class="card-subtitle">Artist</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="image">
+              <img src="Images/atif.jpeg" alt="">
+              <h3 class="card-title">Atif Aslam</h3>
+              <p class="card-subtitle">Artist</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="image">
+              <img src="Images/ani.jpg" alt="">
+              <h3 class="card-title">Anirudh Ravichander</h3>
+              <p class="card-subtitle">Artist</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="top-head">
+          <div class="top">
+            <h2>Popular albums and singles</h2>
+          </div>
+          <div class="showall">
+            <a href="">Show all</a>
+          </div>
+        </div>
+        <div class="main-card">
+
+          <div class="card">
+            <img src="Images/Aashiqui_2.jpeg" alt="" class="card-img">
+            <h3 class="card-title">Bandhu 2.0(From "Cocktail 2")</h3>
+            <p class="card-subtitle">Pritam, Kavita Seth, Neeraj Shridhar,Irshad Kamil</p>
+          </div>
+          <div class="card">
+            <img src="Images/jawaani.jpeg" alt="" class="card-img">
+            <h3 class="card-title">Putt Jam Te Lau</h3>
+            <p class="card-subtitle">Prem Dhillon,The Kidd, Jenny Johal</p>
+          </div>
+          <div class="card">
+            <img src="Images/sanam.jpeg" alt="" class="card-img">
+            <h3 class="card-title">Inaam (Ft. Badshah)</h3>
+            <p class="card-subtitle">Jasleen Royal,Badshah, Ansh Chahal</p>
+          </div>
+          <div class="card">
+            <img src="Images/finding.jpeg" alt="" class="card-img">
+            <h3 class="card-title">Headliner</h3>
+            <p class="card-subtitle">Naveen Sandhu, Haakam</p>
+          </div>
+          <div class="card">
+            <img src="Images/young.jpeg" alt="" class="card-img">
+            <h3 class="card-title">Dai Dai</h3>
+            <p class="card-subtitle">Shakira, Burna Boy</p>
+          </div>
+          <div class="card">
+            <img src="Images/raanjhan.jpeg" alt="" class="card-img">
+            <h3 class="card-title">Ucha Lamba Kad Forever (From...</h3>
+            <p class="card-subtitle">Anand Raj Anand, Vikram Montrose, Rubai, Meggh...</p>
+          </div>
+          <div class="card">
+            <img src="Images/Sadi-Sun.jpg" alt="" class="card-img">
+            <h3 class="card-title">Sadi Sun</h3>
+            <p class="card-subtitle">Harsh Nussi</p>
+          </div>
+          <div class="card">
+            <img src="Images/aarzu.jpeg" alt="" class="card-img">
+            <h3 class="card-title" style="font-size: 14px;">Aarzu (With Azim Azhar)</h3>
+            <p class="card-subtitle">Azim Azhar, Noor, Khan, Madhuxo</p>
+          </div>
+          <div class="card">
+            <img src="Images/tere-pass.jpg" alt="" class="card-img">
+            <h3 class="card-title" style="font-size: 15px;">Tere Paas Main -
+              Female Version (From...</h3>
+            <p class="card-subtitle">A.R Rahman, Irshad kamil, Deepali Sahay</p>
+          </div>
+        </div>
+
+        <div class="top-head">
+          <div class="top">
+            <h2>Popular radio</h2>
+          </div>
+          <div class="showall">
+            <a href="">Show all</a>
+          </div>
+        </div>
+        <div class="main-card">
+
+          <div class="card">
+            <img src="Images/ar-radi.jpeg" alt="" class="card-img">
+            <p class="card-subtitle">Pritam, Kavita Seth, Neeraj Shridhar,Irshad Kamil</p>
+          </div>
+          <div class="card">
+            <img src="Images/kk.jpeg" alt="" class="card-img">
+            <p class="card-subtitle">Prem Dhillon,The Kidd, Jenny Johal</p>
+          </div>
+          <div class="card">
+            <img src="Images/sreya.jpeg" alt="" class="card-img">
+            <p class="card-subtitle">Jasleen Royal,Badshah, Ansh Chahal</p>
+          </div>
+          <div class="card">
+            <img src="Images/alka.jpeg" alt="" class="card-img">
+            <p class="card-subtitle">Naveen Sandhu, Haakam</p>
+          </div>
+          <div class="card">
+            <img src="Images/diljith.jpeg" alt="" class="card-img">
+            <p class="card-subtitle">Shakira, Burna Boy</p>
+          </div>
+          <div class="card">
+            <img src="Images/arr-radi.jpeg" alt="" class="card-img">
+            <p class="card-subtitle">Anand Raj Anand, Vikram Montrose, Rubai, Meggh...</p>
+          </div>
+          <div class="card">
+            <img src="Images/yo-radi.jpeg" alt="" class="card-img">
+            <p class="card-subtitle">Harsh Nussi</p>
+          </div>
+          <div class="card">
+            <img src="Images/sidhu-radi.jpeg" alt="" class="card-img">
+            <p class="card-subtitle">Azim Azhar, Noor, Khan, Madhuxo</p>
+          </div>
+          <div class="card">
+            <img src="Images/kishor.jpeg" alt="" class="card-img">
+            <h3 class="card-title" style="font-size: 15px;">Tere Paas Main -
+              <p class="card-subtitle">A.R Rahman, Irshad kamil, Deepali Sahay</p>
+          </div>
+        </div>
+
+        <div class="top-head">
+          <div class="top">
+            <h2>Featured Charts</h2>
+          </div>
+          <div class="showall">
+            <a href="">Show all</a>
+          </div>
+        </div>
+        <div class="main-card">
+
+          <div class="card">
+            <img src="Images/top-song.jpg" alt="" class="card-img">
+            <p class="card-subtitle">Your weekly update of
+              the most played tracks...</p>
+          </div>
+          <div class="card">
+            <img src="Images/top-india.jpg" alt="" class="card-img">
+            <p class="card-subtitle">Your weekly update of
+              the most played tracks...</p>
+          </div>
+          <div class="card">
+            <img src="Images/top-50.jpg" alt="" class="card-img">
+            <p class="card-subtitle">Your daily update of
+              the most played tracks righ...</p>
+          </div>
+          <div class="card">
+            <img src="Images/top-50-ind.jpg" alt="" class="card-img">
+            <p class="card-subtitle">Your daily update of
+              the most played tracks righ...</p>
+          </div>
+        </div>
+
+<div class="footer-top">
+        <div class="footer-col">
+          <h3>Company</h3>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">For the Record</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Communities</h3>
+          <ul>
+            <li><a href="#">For Artists</a></li>
+            <li><a href="#">Developers</a></li>
+            <li><a href="#">Advertising</a></li>
+            <li><a href="#">Investors</a></li>
+            <li><a href="#">Vendors</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Useful links</h3>
+          <ul>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Free Mobile App</a></li>
+            <li><a href="#">Popular by Country</a></li>
+            <li><a href="#">Import your music</a></li>
+
+
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Spotify Plans</h3>
+          <ul>
+            <li><a href="#">Premium Standard</a></li>
+            <li><a href="#">Premium Platinum</a></li>
+            <li><a href="#">Premium Student</a></li>
+            <li><a href="#">Spotify Free</a></li>
+          </ul>
+        </div>
+
+        <div class="icons">
+          <a href=""><i class="fa-brands fa-instagram"></i></a>
+          <a href=""><i class="fa-brands fa-twitter"></i></a>
+          <a href=""><i class="fa-brands fa-facebook"></i></a>
+        </div>
+        </div>
+
+
+        <div class="copy">
+          <p>&copy; 2026 Spotify AB</p>
+        </div>
+
+
+      </div>
+    </div>
+
+    <footer class="last">
+      <div class="foot-bar">
+        <div class="text-section">
+          <p class="title">Preview of Spotify</p>
+          <p class="subtitle">Sign up to get unlimited songs and podcasts with occasional ads.No credit card needed.</p>
+        </div>
+        <a href="#" class="signup-btn">Sign up free</a>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>
